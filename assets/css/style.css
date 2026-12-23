@@ -46,7 +46,7 @@ body {
 .container .header h1 {
   font-size: 6rem;
   font-weight: 800;
-  color: rgba(255, 255, 255, 0.85);
+  color: transparent;
   background: linear-gradient(
     to right,
     rgba(255, 255, 255, 0.85),
@@ -54,15 +54,10 @@ body {
   );
   background-clip: text;
   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   text-shadow:
     1px 1px 0 rgba(0, 0, 0, 0.025),
     2px 2px 0 rgba(0, 0, 0, 0.05);
-}
-
-@supports (-webkit-text-fill-color: transparent) {
-  .container .header h1 {
-    -webkit-text-fill-color: transparent;
-  }
 }
 
 .container .header p {
@@ -73,7 +68,7 @@ body {
   word-spacing: 1px;
   text-align: center;
   margin: -12px 0 0 0;
-  color: rgba(255, 255, 255, 0.7);
+  color: transparent;
   background: linear-gradient(
     to right,
     rgba(255, 255, 255, 0.7),
@@ -81,13 +76,8 @@ body {
   );
   background-clip: text;
   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   text-shadow: 0 0 2px rgba(0, 0, 0, 0.05);
-}
-
-@supports (-webkit-text-fill-color: transparent) {
-  .container .header p {
-    -webkit-text-fill-color: transparent;
-  }
 }
 
 .container .header img {
